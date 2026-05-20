@@ -1,0 +1,23 @@
+{
+  "name": "Alto Adige Hikes",
+  "short_name": "Alto Adige",
+  "description": "Explore hiking trails and cycling routes in South Tyrol / Alto Adige / Südtirol",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#F59E0B",
+  "orientation": "any",
+  "lang": "it",
+  "scope": "/",
+  "categories": ["travel", "sports", "navigation"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
+}

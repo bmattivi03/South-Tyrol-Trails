@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#F59E0B"/>
+  <!-- Main mountain -->
+  <polygon points="256,88 444,392 68,392" fill="white"/>
+  <!-- Snow cap cutout -->
+  <polygon points="256,88 304,178 208,178" fill="#F59E0B"/>
+  <!-- Background mountain right -->
+  <polygon points="370,195 466,392 274,392" fill="rgba(255,255,255,0.5)"/>
+</svg>

@@ -1,0 +1,105 @@
+# ─── OS / editor clutter ──────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+.AppleDouble
+.LSOverride
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# ─── Secrets / local env ──────────────────────────────────────────────────────
+# Keep .env.example as a template; ignore everything else.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials.json
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.egg-info/
+build/
+dist/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ─── Node / Next.js ───────────────────────────────────────────────────────────
+node_modules/
+.next/
+out/
+.turbo/
+.swc/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Local data / runtime state ───────────────────────────────────────────────
+pgdata/
+postgres-data/
+redis-data/
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.pid
+*.log
+logs/
+
+# ─── Claude Code / agent local state ──────────────────────────────────────────
+.claude/
+.aider*
+CLAUDE.md
+ARCHITECTURE_PLAN.md
+PROGRESS.md
+IMPROVEMENTS_LOG.md
+
+# ─── Internal docs / planning ─────────────────────────────────────────────────
+# Hide every .md file at every depth, then re-include ONLY the root README.
+# Leading slash anchors to repo root — legacy/**/README.md stay ignored.
+*.md
+!/README.md
+
+# Internal specs, worklogs, pitch deck
+docs/superpowers/
+docs/pitch/
+
+# ─── Other ────────────────────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.orig
+.cache/
+coverage/
